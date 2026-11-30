@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:01:46.327Z",
+  "updatedAt": "2026-11-30T17:01:24.609Z",
   "sources": [
     {
       "name": "Premier Ford of Bay Ridge",
@@ -9,7 +9,7 @@
     {
       "name": "Starks Ford",
       "region": "Queens, NY",
-      "status": "HTTP 403 en https://www.starksfordofqueens.com/lease-specials/ · HTTP 403 en https://www.starksfordofqueens.com/specials/ · HTTP 403 en https://www.starksfordofqueens.com/new-inventory/index.htm · HTTP 403 en https://www.starksfordofqueens.com/new-vehicles/ · sin ofertas (navegador) en https://www.starksfordofqueens.com/lease-specials/ · sin ofertas (navegador) en https://www.starksfordofqueens.com/specials/ · sin ofertas (navegador) en https://www.starksfordofqueens.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.starksfordofqueens.com/new-vehicles/"
+      "status": "HTTP 403 en https://www.starksfordofqueens.com/lease-specials/ · HTTP 403 en https://www.starksfordofqueens.com/specials/ · HTTP 403 en https://www.starksfordofqueens.com/new-inventory/index.htm · HTTP 403 en https://www.starksfordofqueens.com/new-vehicles/ · page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.starksfordofqueens.com/lease-specials/\", waiting until \"domcontentloaded\"\n (navegador) en https://www.starksfordofqueens.com/lease-specials/ · sin ofertas (navegador) en https://www.starksfordofqueens.com/specials/ · sin ofertas (navegador) en https://www.starksfordofqueens.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.starksfordofqueens.com/new-vehicles/"
     },
     {
       "name": "Dana Ford",
@@ -29,7 +29,7 @@
     {
       "name": "United CDJR",
       "region": "Brooklyn, NY",
-      "status": "HTTP 403 en https://www.unitedcdjr.com/lease-specials/ · HTTP 403 en https://www.unitedcdjr.com/specials/ · HTTP 403 en https://www.unitedcdjr.com/new-inventory/index.htm · HTTP 403 en https://www.unitedcdjr.com/new-vehicles/ · sin ofertas (navegador) en https://www.unitedcdjr.com/lease-specials/ · sin ofertas (navegador) en https://www.unitedcdjr.com/specials/ · sin ofertas (navegador) en https://www.unitedcdjr.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.unitedcdjr.com/new-vehicles/"
+      "status": "HTTP 403 en https://www.unitedcdjr.com/lease-specials/ · fetch failed en https://www.unitedcdjr.com/specials/ · HTTP 403 en https://www.unitedcdjr.com/new-inventory/index.htm · fetch failed en https://www.unitedcdjr.com/new-vehicles/ · sin ofertas (navegador) en https://www.unitedcdjr.com/lease-specials/ · sin ofertas (navegador) en https://www.unitedcdjr.com/specials/ · sin ofertas (navegador) en https://www.unitedcdjr.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.unitedcdjr.com/new-vehicles/"
     },
     {
       "name": "Island CDJR",
@@ -49,12 +49,12 @@
     {
       "name": "North Bergen Buick GMC",
       "region": "North Bergen, NJ",
-      "status": "HTTP 403 en https://www.northbergenbuickgmc.com/lease-specials/ · HTTP 403 en https://www.northbergenbuickgmc.com/specials/ · HTTP 403 en https://www.northbergenbuickgmc.com/new-inventory/index.htm · HTTP 403 en https://www.northbergenbuickgmc.com/new-vehicles/ · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/lease-specials/ · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/specials/ · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/new-vehicles/"
+      "status": "HTTP 403 en https://www.northbergenbuickgmc.com/lease-specials/ · fetch failed en https://www.northbergenbuickgmc.com/specials/ · fetch failed en https://www.northbergenbuickgmc.com/new-inventory/index.htm · HTTP 403 en https://www.northbergenbuickgmc.com/new-vehicles/ · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/lease-specials/ · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/specials/ · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.northbergenbuickgmc.com/new-vehicles/"
     },
     {
       "name": "Plaza Honda",
       "region": "Brooklyn, NY",
-      "status": "HTTP 404 en https://www.plazahonda.com/lease-specials/ · HTTP 404 en https://www.plazahonda.com/specials/ · sin ofertas en https://www.plazahonda.com/new-inventory/index.htm [14 vehículos en JSON-LD] · sin ofertas en https://www.plazahonda.com/new-vehicles/ [14 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/lease-specials/ · sin ofertas (navegador) en https://www.plazahonda.com/specials/ · sin ofertas (navegador) en https://www.plazahonda.com/new-inventory/index.htm [14 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/new-vehicles/ [14 vehículos en JSON-LD]"
+      "status": "HTTP 404 en https://www.plazahonda.com/lease-specials/ · HTTP 404 en https://www.plazahonda.com/specials/ · sin ofertas en https://www.plazahonda.com/new-inventory/index.htm [13 vehículos en JSON-LD] · sin ofertas en https://www.plazahonda.com/new-vehicles/ [13 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/lease-specials/ · sin ofertas (navegador) en https://www.plazahonda.com/specials/ · sin ofertas (navegador) en https://www.plazahonda.com/new-inventory/index.htm [13 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/new-vehicles/ [13 vehículos en JSON-LD]"
     },
     {
       "name": "CarsDirect — CR-V",
@@ -79,22 +79,22 @@
     {
       "name": "CarsDirect — Hyundai Tucson",
       "region": "agregador por modelo",
-      "status": "ok (5 ofertas)"
+      "status": "ok (12 ofertas)"
     },
     {
       "name": "CarsDirect — Hyundai Santa Fe",
       "region": "agregador por modelo",
-      "status": "ok (4 ofertas)"
+      "status": "ok (13 ofertas)"
     },
     {
       "name": "CarsDirect — Kia Sportage",
       "region": "agregador por modelo",
-      "status": "ok (18 ofertas)"
+      "status": "ok (5 ofertas)"
     },
     {
       "name": "CarsDirect — Kia Sorento",
       "region": "agregador por modelo",
-      "status": "ok (18 ofertas)"
+      "status": "ok (5 ofertas)"
     },
     {
       "name": "CarsDirect — Subaru Forester",
@@ -104,7 +104,7 @@
     {
       "name": "CarsDirect — Mazda CX-50",
       "region": "agregador por modelo",
-      "status": "ok (7 ofertas)"
+      "status": "ok (6 ofertas)"
     },
     {
       "name": "CarsDirect — Nissan Rogue",
@@ -114,7 +114,7 @@
     {
       "name": "CarsDirect — Jeep Cherokee",
       "region": "agregador por modelo",
-      "status": "ok (6 ofertas)"
+      "status": "ok (9 ofertas)"
     },
     {
       "name": "CarsDirect — VW Tiguan",
@@ -144,7 +144,7 @@
     {
       "name": "Plaza Honda",
       "region": "Brooklyn, NY",
-      "status": "HTTP 404 en https://www.plazahonda.com/lease-specials/ · HTTP 404 en https://www.plazahonda.com/specials/ · sin ofertas en https://www.plazahonda.com/new-inventory/index.htm [14 vehículos en JSON-LD] · sin ofertas en https://www.plazahonda.com/new-vehicles/ [14 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/lease-specials/ · sin ofertas (navegador) en https://www.plazahonda.com/specials/ · sin ofertas (navegador) en https://www.plazahonda.com/new-inventory/index.htm [14 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/new-vehicles/ [14 vehículos en JSON-LD]"
+      "status": "HTTP 404 en https://www.plazahonda.com/lease-specials/ · HTTP 404 en https://www.plazahonda.com/specials/ · sin ofertas en https://www.plazahonda.com/new-inventory/index.htm [13 vehículos en JSON-LD] · sin ofertas en https://www.plazahonda.com/new-vehicles/ [13 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/lease-specials/ · sin ofertas (navegador) en https://www.plazahonda.com/specials/ · sin ofertas (navegador) en https://www.plazahonda.com/new-inventory/index.htm [13 vehículos en JSON-LD] · sin ofertas (navegador) en https://www.plazahonda.com/new-vehicles/ [13 vehículos en JSON-LD]"
     },
     {
       "name": "Plaza Hyundai",
@@ -264,7 +264,7 @@
     {
       "name": "Koeppel Subaru",
       "region": "Long Island City, NY",
-      "status": "HTTP 403 en https://www.koeppelsubaru.com/specials/index.htm · HTTP 403 en https://www.koeppelsubaru.com/lease-specials/ · HTTP 403 en https://www.koeppelsubaru.com/specials/ · HTTP 403 en https://www.koeppelsubaru.com/new-inventory/index.htm · HTTP 403 en https://www.koeppelsubaru.com/new-vehicles/ · sin ofertas (navegador) en https://www.koeppelsubaru.com/specials/index.htm · sin ofertas (navegador) en https://www.koeppelsubaru.com/lease-specials/ · sin ofertas (navegador) en https://www.koeppelsubaru.com/specials/ · sin ofertas (navegador) en https://www.koeppelsubaru.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.koeppelsubaru.com/new-vehicles/"
+      "status": "HTTP 403 en https://www.koeppelsubaru.com/specials/index.htm · HTTP 403 en https://www.koeppelsubaru.com/lease-specials/ · fetch failed en https://www.koeppelsubaru.com/specials/ · HTTP 403 en https://www.koeppelsubaru.com/new-inventory/index.htm · fetch failed en https://www.koeppelsubaru.com/new-vehicles/ · sin ofertas (navegador) en https://www.koeppelsubaru.com/specials/index.htm · sin ofertas (navegador) en https://www.koeppelsubaru.com/lease-specials/ · sin ofertas (navegador) en https://www.koeppelsubaru.com/specials/ · sin ofertas (navegador) en https://www.koeppelsubaru.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.koeppelsubaru.com/new-vehicles/"
     },
     {
       "name": "Koeppel Nissan",
