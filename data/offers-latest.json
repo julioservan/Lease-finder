@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:12:47.838Z",
+  "updatedAt": "2026-12-03T18:32:18.903Z",
   "offers": [
     {
       "key": "garden state honda|lease a new 2026 honda cr-v lx awd suv auto (model #: rs4h2tew) for on|39",
@@ -63,7 +63,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-21T03:07:36.243Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "metro honda|honda 304 / 304|36",
@@ -1528,6 +1528,49 @@
       "lastSeen": "2026-12-02T14:12:47.838Z"
     },
     {
+      "key": "metro honda|honda 371 / 371|36",
+      "source": "Metro Honda",
+      "region": "Jersey City, NJ",
+      "url": "https://www.metrohonda.com/lease-specials/",
+      "name": "Honda 371 / 371",
+      "parsed": {
+        "name": "Honda 371 / 371",
+        "monthly": 199,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": 29590,
+        "price": null,
+        "milesPerYear": 10000,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": "1HGCY1F22TA041153",
+        "raw": "New Honda Lease & Finance Specials\n Lease \n Accord \n Civic \n CR-V \n Pilot \n \n Disclaimer New 2026 Honda Accord LX $199 per month plus tax on a 36 month lease. $4,995 total due at signing. Amount due at signing includes $4,995 cash or trade-in equity due from customer. Plus government fees and taxes. Includes a $0 security deposit. Net capitalized cost = $22,516. Capitalized cost reduction = $28,875. On approved credit, not all customers will qualify. On approved credit. 10,000 miles per year, $0.20 per excess mile. End of lease disposition fee of $595. Total lease cost: $7164. MSRP: $29,590. Vehicle(s) eligible: 1HGCY1F22TA041153. Image for illustrative purposes only. Expires on Jan 4, 2027."
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 199,
+        "driveOff": 0,
+        "totalCost": 7164,
+        "effectiveMonthly": 199,
+        "pctOfMsrp": 0.672524501520784,
+        "score": 12.391122278056951,
+        "oneTimeCosts": 199,
+        "dealScore": 96
+      },
+      "isTarget": true,
+      "firstSeen": "2026-12-03T18:32:18.903Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
       "key": "carsdirect — kia sportage|2027 & 2026 kia sportage: prices, special offers, and lease deals|36",
       "source": "CarsDirect — Kia Sportage",
       "region": "agregador por modelo",
@@ -1553,7 +1596,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "The 2027 and 2026 Kia Sportage are now available with lease offers from $239/month, up to $3,000 in cash back, and financing as low as 0% APR with a financing bonus up to $750. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 11/30/2026"
+        "raw": "The 2027 and 2026 Kia Sportage are now available with lease offers from $239/month, up to $3,000 in cash back, and financing as low as 0% APR with a financing bonus up to $750. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/3/2026"
       },
       "metrics": {
         "term": 36,
@@ -1568,7 +1611,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-26T13:28:55.930Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — subaru forester|2027 & 2026 subaru forester: prices, special offers, and lease deals|36",
@@ -1768,7 +1811,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "The 2027 GMC Terrain is now available with lease offers from $279/month, up to $500 in cash back, and financing as low as 7.99% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/1/2026"
+        "raw": "The 2027 GMC Terrain is now available with lease offers from $279/month, up to $500 in cash back, and financing as low as 7.99% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/3/2026"
       },
       "metrics": {
         "term": 36,
@@ -1783,7 +1826,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-01T13:04:30.291Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — toyota rav4|2027 & 2026 toyota rav4: prices, special offers, and lease deals|36",
@@ -1940,7 +1983,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "The 2027 Honda CR-V is now available with lease offers from $289/month and financing as low as 3.49% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/2/2026"
+        "raw": "The 2027 Honda CR-V is now available with lease offers from $289/month and financing as low as 3.49% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/3/2026"
       },
       "metrics": {
         "term": 36,
@@ -1955,7 +1998,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-31T13:01:33.516Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — kia sorento|2027 & 2026 kia sorento: prices, special offers, and lease deals|36",
@@ -1983,7 +2026,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "The 2027 and 2026 Kia Sorento are now available with lease offers from $299/month, up to $4,250 in cash back, and financing as low as 0% APR with a financing bonus up to $750. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 11/30/2026"
+        "raw": "The 2027 and 2026 Kia Sorento are now available with lease offers from $299/month, up to $4,250 in cash back, and financing as low as 0% APR with a financing bonus up to $750. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/3/2026"
       },
       "metrics": {
         "term": 36,
@@ -1998,7 +2041,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-10T13:02:46.171Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "hyundai city bay ridge|new 2026 hyundai tucson sel plus awd|36",
@@ -2226,6 +2269,54 @@
       "lastSeen": "2026-12-02T14:12:47.838Z"
     },
     {
+      "key": "open road mazda morristown|2026 mazda cx-50 s preferred awd|36",
+      "source": "Open Road Mazda Morristown",
+      "region": "Morristown, NJ",
+      "url": "https://www.openroadmazdaofmorristown.com/newspecials.html",
+      "name": "2026 Mazda CX-50 S Preferred AWD",
+      "parsed": {
+        "name": "2026 Mazda CX-50 S Preferred AWD",
+        "monthly": 209,
+        "term": 36,
+        "dueAtSigning": 3999,
+        "msrp": 27870,
+        "price": null,
+        "milesPerYear": 7500,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": 3790,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": 0,
+        "conditions": [
+          {
+            "key": "toptier",
+            "label": "Top-tier credit"
+          }
+        ],
+        "vin": null,
+        "raw": "Lease offer available on select new 2026 Mazda3 Sedan 2.5 S Select Sport FWD models in dealer stock. Stock #19867. MSRP $27,870. Lease for $209 per month for 36 months with 7,500 miles per year and $0.10 per mile thereafter(subject to confirmation). $3,999 due at signing/delivery. Amount due at signing includes first month’s payment of $209 and total capitalized cost reduction of $3,790. Gross capitalized cost is $27,039.60 and includes selling price of $25,275.40, $999 dealer documentation fee, $750 acquisition fee, and $15.20 cap fee. Net capitalized cost is $23,249.60. Residual value is $17,000.70. Security deposit waived. Available to well-qualified lessees subject to credit approval. Not all applicants will qualify. Dealer sets actual prices. See dealer for complete details."
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 209,
+        "driveOff": 3999,
+        "totalCost": 11314,
+        "effectiveMonthly": 314.27777777777777,
+        "pctOfMsrp": 1.1276561814774946,
+        "score": 7.3899593424076375,
+        "oneTimeCosts": 3999,
+        "dealScore": 71
+      },
+      "isTarget": true,
+      "firstSeen": "2026-11-18T13:01:35.025Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
       "key": "carsdirect — mazda cx-50|2026 mazda cx-50: prices, special offers, and lease deals|36",
       "source": "CarsDirect — Mazda CX-50",
       "region": "agregador por modelo",
@@ -2309,7 +2400,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "lester glenn ford|2026 ford bronco sport|36",
@@ -2455,6 +2546,49 @@
       "lastSeen": "2026-12-01T13:04:30.291Z"
     },
     {
+      "key": "carsdirect — subaru forester|2026 subaru forester deals|36",
+      "source": "CarsDirect — Subaru Forester",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/subaru/forester/prices-deals",
+      "name": "2026 Subaru Forester Deals",
+      "parsed": {
+        "name": "2026 Subaru Forester Deals",
+        "monthly": 341,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": 31445,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "2026 Subaru Forester Deals \n Lease your 2026 Forester Base 4dr All-Wheel Drive as low as $341 per month.\n\n Term: 36 months \n MSRP: $31,445 \n\n Get Quote Estimate Your Payment ›"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 341,
+        "driveOff": 0,
+        "totalCost": 12276,
+        "effectiveMonthly": 341,
+        "pctOfMsrp": 1.084433137223724,
+        "score": 7.684506353861193,
+        "oneTimeCosts": 341,
+        "dealScore": 73
+      },
+      "isTarget": true,
+      "firstSeen": "2026-10-06T17:02:00.076Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
       "key": "open road mazda morristown|2026 mazda cx-50 awd s select|36",
       "source": "Open Road Mazda Morristown",
       "region": "Morristown, NJ",
@@ -2503,97 +2637,6 @@
       "lastSeen": "2026-11-17T21:01:39.200Z"
     },
     {
-      "key": "open road mazda morristown|2026 mazda cx-50 s preferred awd|36",
-      "source": "Open Road Mazda Morristown",
-      "region": "Morristown, NJ",
-      "url": "https://www.openroadmazdaofmorristown.com/newspecials.html",
-      "name": "2026 Mazda CX-50 S Preferred AWD",
-      "parsed": {
-        "name": "2026 Mazda CX-50 S Preferred AWD",
-        "monthly": 239,
-        "term": 36,
-        "dueAtSigning": 3999,
-        "msrp": 32315,
-        "price": null,
-        "milesPerYear": 7500,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": 3760,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": 0,
-        "conditions": [
-          {
-            "key": "toptier",
-            "label": "Top-tier credit"
-          }
-        ],
-        "vin": null,
-        "raw": "Lease offer available on select new 2026 Mazda CX-50 S Select AWD models in dealer stock. Stock #19821. MSRP $32,315. Lease for $239 per month for 36 months with 7,500 miles per year and $0.10 per mile thereafter. $3,999 due at signing/delivery. Amount due at signing includes first month’s payment of $239 and total capitalized cost reduction of $3,760. Gross capitalized cost is $31,113.69 and includes selling price of $28,950.49, $999 dealer documentation fee, $750 acquisition fee, $399 dealer fee, and $15.20 cap fee. Net capitalized cost is $27,353.69. Residual value is $19,389. Security deposit waived. Available to well-qualified lessees subject to credit approval. Not all applicants will qualify. Dealer sets actual prices. See dealer for complete details."
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 239,
-        "driveOff": 3999,
-        "totalCost": 12364,
-        "effectiveMonthly": 343.44444444444446,
-        "pctOfMsrp": 1.0628019323671498,
-        "score": 7.84090909090909,
-        "oneTimeCosts": 3999,
-        "dealScore": 75
-      },
-      "isTarget": true,
-      "firstSeen": "2026-11-18T13:01:35.025Z",
-      "lastSeen": "2026-12-01T13:04:30.291Z"
-    },
-    {
-      "key": "carsdirect — toyota rav4|2026 toyota rav4 deals|36",
-      "source": "CarsDirect — Toyota RAV4",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/toyota/rav4/prices-deals",
-      "name": "2026 Toyota RAV4 Deals",
-      "parsed": {
-        "name": "2026 Toyota RAV4 Deals",
-        "monthly": 348,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 33495,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "2026 Toyota RAV4 Deals \n Lease your 2026 RAV4 LE 4dr Front-Wheel Drive as low as $348 per month.\n\n Term: 36 months \n MSRP: $33,495 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 348,
-        "driveOff": 0,
-        "totalCost": 12528,
-        "effectiveMonthly": 348,
-        "pctOfMsrp": 1.0389610389610389,
-        "score": 8.020833333333334,
-        "oneTimeCosts": 348,
-        "dealScore": 76
-      },
-      "isTarget": true,
-      "firstSeen": "2026-11-19T17:01:48.346Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
       "key": "carsdirect — jeep cherokee|2026 jeep cherokee: prices, special offers, and lease deals|36",
       "source": "CarsDirect — Jeep Cherokee",
       "region": "agregador por modelo",
@@ -2637,6 +2680,49 @@
       "lastSeen": "2026-10-23T13:03:08.961Z"
     },
     {
+      "key": "carsdirect — toyota rav4|2026 toyota rav4 deals|36",
+      "source": "CarsDirect — Toyota RAV4",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/toyota/rav4/prices-deals",
+      "name": "2026 Toyota RAV4 Deals",
+      "parsed": {
+        "name": "2026 Toyota RAV4 Deals",
+        "monthly": 365,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": 33495,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "2026 Toyota RAV4 Deals \n Lease your 2026 RAV4 LE 4dr Front-Wheel Drive as low as $365 per month.\n\n Term: 36 months \n MSRP: $33,495 \n\n Get Quote Estimate Your Payment ›"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 365,
+        "driveOff": 0,
+        "totalCost": 13140,
+        "effectiveMonthly": 365,
+        "pctOfMsrp": 1.0897148828183312,
+        "score": 7.647260273972603,
+        "oneTimeCosts": 365,
+        "dealScore": 73
+      },
+      "isTarget": true,
+      "firstSeen": "2026-11-19T17:01:48.346Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
       "key": "paragon honda|2026 honda cr-v  lx|39",
       "source": "Paragon Honda",
       "region": "Queens, NY",
@@ -2667,7 +2753,7 @@
           }
         ],
         "vin": null,
-        "raw": "2026 Honda CR-V  LX\nLease this 2026 Honda CR-V LX (Model #: RS4H2TEW) for $269.00 per month for 39 months closed-end lease with approved Excellent Tier 1 credit from Honda Financial Services. Not all customers will qualify. Total Due at signing $4,038.00 includes $2,999.00 down payment and $0.00 security deposit, $269.00 first month&rsquo;s payment, $595.00 acquisition fee, and $175 Dealer Doc Fee. Dealer-applied and other eligible dealer incentives are used to calculate the advertised lease. Total due at signing excludes tax, tag, and registration fees. Lease available through Honda Financial Services. Lessee responsible for auto insurance, maintenance, repairs, excessive wear and tear, and excess mileage over 10000 miles/year at the rate of $0.20/mile and any agreed upon penalties or other charges for payment delinquency. Early lease termination fee may apply. Total monthly payments are $10,491.00. Option to purchase vehicle at lease end is $21,624.75. Offers cannot be combined with any other advertised offer. Any stock photos used are for illustrative purposes only and may not represent the exact vehicle. Offer expires 12/08/2026. NYSDMV #7018652. Paragon Honda Lot DCA #1259957. Paragon Honda Certified Pre-Owned Lot DCA #1262007. Paragon Honda Pre-Owned Lot DCA #1262014."
+        "raw": "2026 Honda CR-V  LX\nLease this 2026 Honda CR-V LX (Model #: RS4H2TEW) for $269.00 per month for 39 months closed-end lease with approved Excellent Tier 1 credit from Honda Financial Services. Not all customers will qualify. Total Due at signing $4,038.00 includes $2,999.00 down payment and $0.00 security deposit, $269.00 first month&rsquo;s payment, $595.00 acquisition fee, and $175 Dealer Doc Fee. Dealer-applied and other eligible dealer incentives are used to calculate the advertised lease. Total due at signing excludes tax, tag, and registration fees. Lease available through Honda Financial Services. Lessee responsible for auto insurance, maintenance, repairs, excessive wear and tear, and excess mileage over 10000 miles/year at the rate of $0.20/mile and any agreed upon penalties or other charges for payment delinquency. Early lease termination fee may apply. Total monthly payments are $10,491.00. Option to purchase vehicle at lease end is $21,624.75. Offers cannot be combined with any other advertised offer. Any stock photos used are for illustrative purposes only and may not represent the exact vehicle. Offer expires 01/04/2027. NYSDMV #7018652. Paragon Honda Lot DCA #1259957. Paragon Honda Certified Pre-Owned Lot DCA #1262007. Paragon Honda Pre-Owned Lot DCA #1262014."
       },
       "metrics": {
         "term": 39,
@@ -2682,7 +2768,50 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-24T13:01:45.757Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
+      "key": "penn toyota|penn toyota|36",
+      "source": "Penn Toyota",
+      "region": "Greenvale, LI",
+      "url": "https://www.penntoyota.com/new-specials/",
+      "name": "Penn Toyota",
+      "parsed": {
+        "name": "Penn Toyota",
+        "monthly": 369,
+        "term": null,
+        "dueAtSigning": null,
+        "msrp": null,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE LEASE FOR $369 PER MONTH"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 369,
+        "driveOff": 0,
+        "totalCost": 13284,
+        "effectiveMonthly": 369,
+        "pctOfMsrp": null,
+        "score": null,
+        "oneTimeCosts": 369,
+        "dealScore": null
+      },
+      "isTarget": true,
+      "firstSeen": "2026-11-09T21:01:41.093Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 lease deals near you|39",
@@ -2769,6 +2898,49 @@
       "isTarget": true,
       "firstSeen": "2026-11-19T17:01:48.346Z",
       "lastSeen": "2026-11-29T21:01:42.208Z"
+    },
+    {
+      "key": "carsdirect — vw tiguan|2027 volkswagen tiguan deals|36",
+      "source": "CarsDirect — VW Tiguan",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/volkswagen/tiguan/prices-deals",
+      "name": "2027 Volkswagen Tiguan Deals",
+      "parsed": {
+        "name": "2027 Volkswagen Tiguan Deals",
+        "monthly": 377,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": 32730,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips Volkswagen Tiguan Target Price \n \n Volkswagen Tiguan Lease Deals Near You\n 2027 Volkswagen Tiguan Deals \n Lease your 2027 Tiguan S 4dr Front-Wheel Drive as low as $377 per month.\n\n Term: 36 months \n MSRP: $32,730 \n\n Get Quote Estimate Your Payment ›"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 377,
+        "driveOff": 0,
+        "totalCost": 13572,
+        "effectiveMonthly": 377,
+        "pctOfMsrp": 1.1518484570730216,
+        "score": 7.23474801061008,
+        "oneTimeCosts": 377,
+        "dealScore": 70
+      },
+      "isTarget": true,
+      "firstSeen": "2026-10-16T13:03:10.699Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — hyundai tucson|hyundai tucson lease deals near you|36",
@@ -2862,17 +3034,17 @@
       "lastSeen": "2026-11-02T21:01:53.531Z"
     },
     {
-      "key": "penn toyota|penn toyota|36",
-      "source": "Penn Toyota",
-      "region": "Greenvale, LI",
-      "url": "https://www.penntoyota.com/new-specials/",
-      "name": "Penn Toyota",
+      "key": "carsdirect — vw tiguan|2026 volkswagen tiguan deals|36",
+      "source": "CarsDirect — VW Tiguan",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/volkswagen/tiguan/prices-deals",
+      "name": "2026 Volkswagen Tiguan Deals",
       "parsed": {
-        "name": "Penn Toyota",
-        "monthly": 379,
-        "term": null,
+        "name": "2026 Volkswagen Tiguan Deals",
+        "monthly": 383,
+        "term": 36,
         "dueAtSigning": null,
-        "msrp": null,
+        "msrp": 32280,
         "price": null,
         "milesPerYear": null,
         "residualPct": null,
@@ -2887,22 +3059,22 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE LEASE FOR $379 PER MONTH"
+        "raw": "2026 Volkswagen Tiguan Deals \n Lease your 2026 Tiguan S 4dr Front-Wheel Drive as low as $383 per month.\n\n Term: 36 months \n MSRP: $32,280 \n\n Get Quote Estimate Your Payment ›"
       },
       "metrics": {
         "term": 36,
-        "monthlyPayment": 379,
+        "monthlyPayment": 383,
         "driveOff": 0,
-        "totalCost": 13644,
-        "effectiveMonthly": 379,
-        "pctOfMsrp": null,
-        "score": null,
-        "oneTimeCosts": 379,
-        "dealScore": null
+        "totalCost": 13788,
+        "effectiveMonthly": 383,
+        "pctOfMsrp": 1.1864931846344486,
+        "score": 7.023498694516971,
+        "oneTimeCosts": 383,
+        "dealScore": 68
       },
       "isTarget": true,
-      "firstSeen": "2026-11-09T21:01:41.093Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "firstSeen": "2026-10-16T13:03:10.699Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "penn toyota|new 2026 toyota rav4 4wd 5dr. wagon le|36",
@@ -3045,7 +3217,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "toyota — ofertas greater ny|toyota certified used vehicles|39",
@@ -3088,7 +3260,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T13:01:45.451Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 lease deals near you|36",
@@ -3132,6 +3304,101 @@
       "isTarget": true,
       "firstSeen": "2026-07-22T00:12:05.649Z",
       "lastSeen": "2026-11-19T13:05:20.211Z"
+    },
+    {
+      "key": "penn toyota|new 2026 toyota rav4 4wd 5dr. wagon le|39",
+      "source": "Penn Toyota",
+      "region": "Greenvale, LI",
+      "url": "https://www.penntoyota.com/new-specials/",
+      "name": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE",
+      "parsed": {
+        "name": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE",
+        "monthly": 369,
+        "term": 39,
+        "dueAtSigning": 1294,
+        "msrp": null,
+        "price": null,
+        "milesPerYear": 10000,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": 4.99,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": 0,
+        "conditions": [
+          {
+            "key": "toptier",
+            "label": "Top-tier credit"
+          },
+          {
+            "key": "tradein",
+            "label": "Requires trade-in"
+          }
+        ],
+        "vin": null,
+        "raw": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE\n\nLEASE FOR $369 PER MONTH FOR 39 MONTHS\n\n$1,294 DUE AT SIGNING\n\nOR AS LOW AS 4.99% APR FOR 60 MONTHS\n\nLease: Terms available on approved credit through Toyota Financial Services (TFS) at participating Toyota dealers. Not all customers qualify. Lease example based on 2026 RAV4 4WD 5Dr. Wagon LE Hybrid CVT Model 4435 with Total SRP of $35,234, net capitalized cost of $34,093, and a lease end purchase amount of $27,483. $1,294 Due at Signing includes $0 customer down payment and first month's payment of $369, $175 Doc Fee. and $750 Bank Fee. Plus, tax, additional vehicle options and DMV fees. Security Deposit waived for only very well qualified customers. Dealer contribution may vary and could affect lease payment. Individual dealer prices, monthly payment, and other terms and offers may vary. Must lease from participating dealer's stock and terms are subject to vehicle availability. Lessee is responsible for maintenance, excess wear and use, and will pay $0.15 per mile for all mileage over 10,000 miles per year. $350 disposition fee is due at lease end. Offer cannot be combined with TFS Finance Cash, Down Payment Assistance, Trade-in Assistance, Customer Cash, APR, Finance Subvention Cash. Offer available in CT, NJ, NY regardless of buyer's residency; void where prohibited. Expires 01-04-2027. Dealer sets final price.\n\nAPR: Qualified customers who finance a new 2026 RAV4 can receive as low as 4.99% APR for 60 months with 60 monthly payments of $18.87 for every $1,000 financed. Terms available on approved credit through Toyota Financial Services (TFS) at participating Toyota dealers. For only very well qualified customers. Amount financed, down payment amount, and credit worthiness may impact availability of offer. Dealer contribution may vary and could affect price. Individual dealer prices, other terms and offers may vary. Must take retail delivery from dealer's stock and terms subject to vehicle availability. Offer cannot be combined with TFS Lease Cash, Down Payment Assistance, Trade-in Assistance, Customer Cash, Lease, Lease Subvention Cash. See your participating Toyota dealer for details. Dealer sets final price. Offer available in CT, NJ, NY regardless of buyer's residency; void where prohibited. $175 Doc Fee, tax, additional vehicle options and DMV fees not included. Not all customers will qualify. See dealer for complete details. Offers expire 01-04-2027"
+      },
+      "metrics": {
+        "term": 39,
+        "monthlyPayment": 369,
+        "driveOff": 1294,
+        "totalCost": 15316,
+        "effectiveMonthly": 392.71794871794873,
+        "pctOfMsrp": null,
+        "score": null,
+        "oneTimeCosts": 1294,
+        "dealScore": null
+      },
+      "isTarget": true,
+      "firstSeen": "2026-11-09T21:01:41.093Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
+      "key": "carsdirect — subaru forester|2027 subaru forester deals|36",
+      "source": "CarsDirect — Subaru Forester",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/subaru/forester/prices-deals",
+      "name": "2027 Subaru Forester Deals",
+      "parsed": {
+        "name": "2027 Subaru Forester Deals",
+        "monthly": 398,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": 31520,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips Subaru Forester Target Price \n \n Subaru Forester Lease Deals Near You\n 2027 Subaru Forester Deals \n Lease your 2027 Forester Base 4dr All-Wheel Drive as low as $398 per month.\n\n Term: 36 months \n MSRP: $31,520 \n\n Get Quote Estimate Your Payment ›"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 398,
+        "driveOff": 0,
+        "totalCost": 14328,
+        "effectiveMonthly": 398,
+        "pctOfMsrp": 1.2626903553299493,
+        "score": 6.599664991624791,
+        "oneTimeCosts": 398,
+        "dealScore": 64
+      },
+      "isTarget": true,
+      "firstSeen": "2026-10-06T17:02:00.076Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2027 & 2026 jeep cherokee: prices, special offers, and lease deals|36",
@@ -3311,58 +3578,6 @@
       "lastSeen": "2026-11-30T21:01:51.943Z"
     },
     {
-      "key": "penn toyota|new 2026 toyota rav4 4wd 5dr. wagon le|39",
-      "source": "Penn Toyota",
-      "region": "Greenvale, LI",
-      "url": "https://www.penntoyota.com/new-specials/",
-      "name": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE",
-      "parsed": {
-        "name": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE",
-        "monthly": 379,
-        "term": 39,
-        "dueAtSigning": 1304,
-        "msrp": null,
-        "price": null,
-        "milesPerYear": 10000,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": 4.99,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [
-          {
-            "key": "toptier",
-            "label": "Top-tier credit"
-          },
-          {
-            "key": "tradein",
-            "label": "Requires trade-in"
-          }
-        ],
-        "vin": null,
-        "raw": "NEW 2026 TOYOTA RAV4 4WD 5DR. WAGON LE\n\nLEASE FOR $379 PER MONTH FOR 39 MONTHS\n\n$1,304 DUE AT SIGNING\n\nOR AS LOW AS 4.99% APR FOR 48 MONTHS\n\nLease: Terms available on approved credit through Toyota Financial Services (TFS) at participating Toyota dealers. Not all customers qualify. Lease example based on 2026 RAV4 4WD 5Dr. Wagon LE Hybrid CVT Model 4435 with Total SRP of $35,234, net capitalized cost of $34,439, and a lease end purchase amount of $27,483. $1,304 Due at Signing includes $0 customer down payment and first month's payment of $379, $175 Doc Fee. and $750 Bank Fee. Plus, tax, additional vehicle options and DMV fees. Dealer contribution may vary and could affect lease payment. Individual dealer prices, monthly payment, and other terms and offers may vary. Must lease from participating dealer's stock and terms are subject to vehicle availability. Lessee is responsible for maintenance, excess wear and use, and will pay $0.15 per mile for all mileage over 10,000 miles per year. $350 disposition fee is due at lease end. Offer cannot be combined with TFS Finance Cash, Down Payment Assistance, Trade-in Assistance, Customer Cash, APR, Finance Subvention Cash. Offer available in CT, NJ, NY regardless of buyer's residency; void where prohibited. Dealer sets final price.\n\nAPR: Qualified customers who finance a new 2026 RAV4 can receive as low as 4.99% APR for 48 months with 48 monthly payments of $23.02 for every $1,000 financed. Terms available on approved credit through Toyota Financial Services (TFS) at participating Toyota dealers. For only very well-qualified customers. Amount financed, down payment amount, and credit worthiness may impact availability of offer. Dealer contribution may vary and could affect price. Individual dealer prices, other terms and offers may vary. Must take retail delivery from dealer's stock and terms subject to vehicle availability. Offer cannot be combined with TFS Lease Cash, Down Payment Assistance, Trade-in Assistance, Customer Cash, Lease, Lease Subvention Cash. See your participating Toyota dealer for details. Dealer sets final price. Offer available in CT, NJ, NY regardless of buyer's residency; void where prohibited. $175 Doc Fee, tax, additional vehicle options and DMV fees not included. Not all customers will qualify. See dealer for complete details. Offers expire 11-30-2026."
-      },
-      "metrics": {
-        "term": 39,
-        "monthlyPayment": 379,
-        "driveOff": 1304,
-        "totalCost": 15706,
-        "effectiveMonthly": 402.71794871794873,
-        "pctOfMsrp": null,
-        "score": null,
-        "oneTimeCosts": 1304,
-        "dealScore": null
-      },
-      "isTarget": true,
-      "firstSeen": "2026-11-09T21:01:41.093Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
-    },
-    {
       "key": "carsdirect — cr-v|2026 honda cr-v deals|39",
       "source": "CarsDirect — CR-V",
       "region": "agregador por modelo",
@@ -3489,7 +3704,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T21:01:27.989Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — cr-v|honda cr-v lease deals near you|39",
@@ -3532,7 +3747,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-04T13:01:27.542Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — cr-v|2026 honda cr-v deals|36",
@@ -3618,7 +3833,50 @@
       },
       "isTarget": true,
       "firstSeen": "2026-09-29T13:06:15.064Z",
-      "lastSeen": "2026-12-01T13:04:30.291Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
+      "key": "carsdirect — gmc terrain|gmc terrain lease deals near you|36",
+      "source": "CarsDirect — GMC Terrain",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/gmc/terrain/prices-deals",
+      "name": "GMC Terrain Lease Deals Near You",
+      "parsed": {
+        "name": "GMC Terrain Lease Deals Near You",
+        "monthly": 279,
+        "term": 36,
+        "dueAtSigning": 5239,
+        "msrp": null,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips GMC Terrain Target Price \n \n GMC Terrain Lease Deals Near You\n Special Lease Offer\n Exp. 1/4/2027\n\n 2027 Terrain Elevation FWD\n $279 Per Month \n 36 Months \n $5,239 Due at Signing \n \n Claim Your Offer Offer Details ›"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 279,
+        "driveOff": 5239,
+        "totalCost": 15004,
+        "effectiveMonthly": 416.77777777777777,
+        "pctOfMsrp": null,
+        "score": null,
+        "oneTimeCosts": 5239,
+        "dealScore": null
+      },
+      "isTarget": true,
+      "firstSeen": "2026-10-03T14:30:15.929Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue deals|72",
@@ -3704,7 +3962,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-31T13:01:33.516Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — kia sportage|2026 kia sportage deals|36",
@@ -3747,7 +4005,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-26T13:28:55.930Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "autoworld kia|2026 kia sorento lx|24",
@@ -3795,7 +4053,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — kia sportage|2026 kia sportage deals|72",
@@ -3838,7 +4096,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-26T13:28:55.930Z",
-      "lastSeen": "2026-12-01T13:04:30.291Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "bay ridge honda|2027 honda cr-v hybrid awd sport|39",
@@ -3881,7 +4139,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T21:01:27.989Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — jeep cherokee|jeep cherokee lease deals near you|42",
@@ -4101,7 +4359,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-26T13:28:55.930Z",
-      "lastSeen": "2026-12-01T13:04:30.291Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — kia sportage|2027 kia sportage deals|36",
@@ -4144,7 +4402,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-08-05T17:29:52.258Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — kia sorento|2026 kia sorento deals|72",
@@ -4187,7 +4445,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-09T13:06:00.093Z",
-      "lastSeen": "2026-12-01T13:04:30.291Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "lester glenn gmc|2027 gmc terrain 2027 gmc terrain|36",
@@ -4230,7 +4488,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue deals|36",
@@ -4534,49 +4792,6 @@
       "lastSeen": "2026-12-02T14:12:47.838Z"
     },
     {
-      "key": "carsdirect — subaru forester|2026 subaru forester deals|36",
-      "source": "CarsDirect — Subaru Forester",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/subaru/forester/prices-deals",
-      "name": "2026 Subaru Forester Deals",
-      "parsed": {
-        "name": "2026 Subaru Forester Deals",
-        "monthly": 482,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 31445,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "2026 Subaru Forester Deals \n Lease your 2026 Forester Base 4dr All-Wheel Drive as low as $482 per month.\n\n Term: 36 months \n MSRP: $31,445 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 482,
-        "driveOff": 0,
-        "totalCost": 17352,
-        "effectiveMonthly": 482,
-        "pctOfMsrp": 1.5328351089203371,
-        "score": 5.436549100968188,
-        "oneTimeCosts": 482,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-10-06T17:02:00.076Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
       "key": "carsdirect — subaru forester|2026 subaru forester finance deals|72",
       "source": "CarsDirect — Subaru Forester",
       "region": "agregador por modelo",
@@ -4660,49 +4875,6 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-02T14:12:47.838Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
-      "key": "carsdirect — subaru forester|2027 subaru forester deals|36",
-      "source": "CarsDirect — Subaru Forester",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/subaru/forester/prices-deals",
-      "name": "2027 Subaru Forester Deals",
-      "parsed": {
-        "name": "2027 Subaru Forester Deals",
-        "monthly": 483,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 31520,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips Subaru Forester Target Price \n \n Subaru Forester Lease Deals Near You\n 2027 Subaru Forester Deals \n Lease your 2027 Forester Base 4dr All-Wheel Drive as low as $483 per month.\n\n Term: 36 months \n MSRP: $31,520 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 483,
-        "driveOff": 0,
-        "totalCost": 17388,
-        "effectiveMonthly": 483,
-        "pctOfMsrp": 1.5323604060913705,
-        "score": 5.438233264320221,
-        "oneTimeCosts": 483,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-10-06T17:02:00.076Z",
       "lastSeen": "2026-12-02T14:12:47.838Z"
     },
     {
@@ -4921,49 +5093,6 @@
       "lastSeen": "2026-11-03T21:01:27.989Z"
     },
     {
-      "key": "carsdirect — vw tiguan|2026 volkswagen tiguan deals|36",
-      "source": "CarsDirect — VW Tiguan",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/volkswagen/tiguan/prices-deals",
-      "name": "2026 Volkswagen Tiguan Deals",
-      "parsed": {
-        "name": "2026 Volkswagen Tiguan Deals",
-        "monthly": 495,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 32280,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "2026 Volkswagen Tiguan Deals \n Lease your 2026 Tiguan S 4dr Front-Wheel Drive as low as $495 per month.\n\n Term: 36 months \n MSRP: $32,280 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 495,
-        "driveOff": 0,
-        "totalCost": 17820,
-        "effectiveMonthly": 495,
-        "pctOfMsrp": 1.533457249070632,
-        "score": 5.434343434343434,
-        "oneTimeCosts": 495,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-10-16T13:03:10.699Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
       "key": "carsdirect — vw tiguan|2026 volkswagen tiguan finance deals|72",
       "source": "CarsDirect — VW Tiguan",
       "region": "agregador por modelo",
@@ -5047,7 +5176,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-31T13:01:33.516Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2026 jeep cherokee deals|72",
@@ -5093,49 +5222,6 @@
       "lastSeen": "2026-11-03T21:01:27.989Z"
     },
     {
-      "key": "carsdirect — vw tiguan|2027 volkswagen tiguan deals|36",
-      "source": "CarsDirect — VW Tiguan",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/volkswagen/tiguan/prices-deals",
-      "name": "2027 Volkswagen Tiguan Deals",
-      "parsed": {
-        "name": "2027 Volkswagen Tiguan Deals",
-        "monthly": 502,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 32730,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips Volkswagen Tiguan Target Price \n \n Volkswagen Tiguan Lease Deals Near You\n 2027 Volkswagen Tiguan Deals \n Lease your 2027 Tiguan S 4dr Front-Wheel Drive as low as $502 per month.\n\n Term: 36 months \n MSRP: $32,730 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 502,
-        "driveOff": 0,
-        "totalCost": 18072,
-        "effectiveMonthly": 502,
-        "pctOfMsrp": 1.5337610754659334,
-        "score": 5.433266932270916,
-        "oneTimeCosts": 502,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-10-16T13:03:10.699Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
       "key": "carsdirect — vw tiguan|2027 volkswagen tiguan finance deals|72",
       "source": "CarsDirect — VW Tiguan",
       "region": "agregador por modelo",
@@ -5179,49 +5265,6 @@
       "lastSeen": "2026-12-02T14:12:47.838Z"
     },
     {
-      "key": "carsdirect — gmc terrain|gmc terrain lease deals near you|36",
-      "source": "CarsDirect — GMC Terrain",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/gmc/terrain/prices-deals",
-      "name": "GMC Terrain Lease Deals Near You",
-      "parsed": {
-        "name": "GMC Terrain Lease Deals Near You",
-        "monthly": 507,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 33095,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips GMC Terrain Target Price \n \n GMC Terrain Lease Deals Near You\n Lease your 2027 Terrain Elevation 4dr Front-Wheel Drive as low as $507 per month.\n\n Term: 36 months \n MSRP: $33,095 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 507,
-        "driveOff": 0,
-        "totalCost": 18252,
-        "effectiveMonthly": 507,
-        "pctOfMsrp": 1.5319534672911317,
-        "score": 5.439677843523997,
-        "oneTimeCosts": 507,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-10-03T14:30:15.929Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
       "key": "carsdirect — jeep cherokee|2027 jeep cherokee deals|36",
       "source": "CarsDirect — Jeep Cherokee",
       "region": "agregador por modelo",
@@ -5262,7 +5305,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-22T00:12:05.649Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 financing deals & rebates near you|72",
@@ -5348,49 +5391,6 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-02T14:12:47.838Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
-    },
-    {
-      "key": "carsdirect — toyota rav4|2027 toyota rav4 deals|36",
-      "source": "CarsDirect — Toyota RAV4",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/toyota/rav4/prices-deals",
-      "name": "2027 Toyota RAV4 Deals",
-      "parsed": {
-        "name": "2027 Toyota RAV4 Deals",
-        "monthly": 519,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 33895,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips Toyota RAV4 Target Price \n \n Toyota RAV4 Lease Deals Near You\n 2027 Toyota RAV4 Deals \n Lease your 2027 RAV4 LE 4dr Front-Wheel Drive as low as $519 per month.\n\n Term: 36 months \n MSRP: $33,895 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 519,
-        "driveOff": 0,
-        "totalCost": 18684,
-        "effectiveMonthly": 519,
-        "pctOfMsrp": 1.5311992919309632,
-        "score": 5.442357096981374,
-        "oneTimeCosts": 519,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-11-19T17:01:48.346Z",
       "lastSeen": "2026-12-02T14:12:47.838Z"
     },
     {
@@ -5480,6 +5480,49 @@
       "lastSeen": "2026-11-05T17:01:59.292Z"
     },
     {
+      "key": "carsdirect — toyota rav4|2027 toyota rav4 deals|36",
+      "source": "CarsDirect — Toyota RAV4",
+      "region": "agregador por modelo",
+      "url": "https://www.carsdirect.com/toyota/rav4/prices-deals",
+      "name": "2027 Toyota RAV4 Deals",
+      "parsed": {
+        "name": "2027 Toyota RAV4 Deals",
+        "monthly": 535,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": 33895,
+        "price": null,
+        "milesPerYear": null,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": null,
+        "raw": "Lease Deals Financing & Rebates Payment Calculator Buying Tips Toyota RAV4 Target Price \n \n Toyota RAV4 Lease Deals Near You\n 2027 Toyota RAV4 Deals \n Lease your 2027 RAV4 LE 4dr Front-Wheel Drive as low as $535 per month.\n\n Term: 36 months \n MSRP: $33,895 \n\n Get Quote Estimate Your Payment ›"
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 535,
+        "driveOff": 0,
+        "totalCost": 19260,
+        "effectiveMonthly": 535,
+        "pctOfMsrp": 1.578403894379702,
+        "score": 5.279595015576324,
+        "oneTimeCosts": 535,
+        "dealScore": 46
+      },
+      "isTarget": true,
+      "firstSeen": "2026-11-19T17:01:48.346Z",
+      "lastSeen": "2026-12-03T18:32:18.903Z"
+    },
+    {
       "key": "carsdirect — kia sorento|2026 kia sorento deals|36",
       "source": "CarsDirect — Kia Sorento",
       "region": "agregador por modelo",
@@ -5520,7 +5563,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-10T13:02:46.171Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2026 jeep cherokee deals|36",
@@ -5634,7 +5677,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "Jeep Cherokee Financing Deals & Rebates Near You\n 2027 Jeep Cherokee Finance Deals \n Finance your 2027 Cherokee Base 4dr 4x4 as low as $570 per month.\n\n Term: 72 months \n MSRP: $37,125 \n\n Get Quote Estimate Your Payment ›"
+        "raw": "Jeep Cherokee Financing Deals & Rebates Near You\n Best Deals See All Offers \n 2027 Jeep Cherokee Finance Deals \n Finance your 2027 Cherokee Base 4dr 4x4 as low as $570 per month.\n\n Term: 72 months \n MSRP: $37,125 \n\n Get Quote Estimate Your Payment ›"
       },
       "metrics": {
         "term": 72,
@@ -5649,7 +5692,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-22T00:12:05.649Z",
-      "lastSeen": "2026-12-02T14:12:47.838Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     },
     {
       "key": "carsdirect — kia sorento|2027 kia sorento deals|36",
@@ -5692,7 +5735,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-11-30T21:01:51.943Z"
+      "lastSeen": "2026-12-03T18:32:18.903Z"
     }
   ]
 }
