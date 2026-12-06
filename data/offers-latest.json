@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:59:12.886Z",
+  "updatedAt": "2026-12-06T02:03:17.720Z",
   "offers": [
     {
       "key": "garden state honda|lease a new 2026 honda cr-v lx awd suv auto (model #: rs4h2tew) for on|39",
@@ -63,7 +63,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-21T03:07:36.243Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "metro honda|honda 304 / 304|36",
@@ -1654,7 +1654,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-05T20:59:12.886Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — kia sportage|2027 & 2026 kia sportage: prices, special offers, and lease deals|36",
@@ -1897,7 +1897,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "The 2027 GMC Terrain is now available with lease offers from $279/month, up to $500 in cash back, and financing as low as 7.99% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/5/2026"
+        "raw": "The 2027 GMC Terrain is now available with lease offers from $279/month, up to $500 in cash back, and financing as low as 7.99% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/6/2026"
       },
       "metrics": {
         "term": 36,
@@ -1912,7 +1912,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — toyota rav4|2027 & 2026 toyota rav4: prices, special offers, and lease deals|36",
@@ -2060,7 +2060,7 @@
         "residualPct": null,
         "residualAmount": null,
         "moneyFactor": null,
-        "apr": 3.49,
+        "apr": 3.99,
         "downPayment": null,
         "acqFee": null,
         "dealerFee": null,
@@ -2069,7 +2069,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "The 2027 Honda CR-V is now available with lease offers from $289/month and financing as low as 3.49% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/5/2026"
+        "raw": "The 2027 Honda CR-V is now available with lease offers from $289/month and financing as low as 3.99% APR with a financing bonus up to $500. CarsDirect updates these deals daily to reflect the latest offers available in your area.\n Last updated: 12/6/2026"
       },
       "metrics": {
         "term": 36,
@@ -2084,7 +2084,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-31T13:01:33.516Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — kia sorento|2027 & 2026 kia sorento: prices, special offers, and lease deals|36",
@@ -2175,7 +2175,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-10T13:04:05.228Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "hyundai city bay ridge|available hyundai offers:|36",
@@ -2400,7 +2400,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-18T13:01:35.025Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — mazda cx-50|2026 mazda cx-50: prices, special offers, and lease deals|36",
@@ -2486,7 +2486,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — bronco sport|2027 & 2026 ford bronco sport: prices, special offers, and lease deals|36",
@@ -2620,7 +2620,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T17:02:00.076Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "open road mazda morristown|2026 mazda cx-50 awd s select|36",
@@ -2754,7 +2754,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-19T17:01:48.346Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "paragon honda|2026 honda cr-v  lx|39",
@@ -2802,7 +2802,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-24T13:01:45.757Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "penn toyota|penn toyota|36",
@@ -2845,7 +2845,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-09T21:01:41.093Z",
-      "lastSeen": "2026-12-04T21:16:16.037Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 lease deals near you|39",
@@ -2974,7 +2974,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-16T13:03:10.699Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — hyundai tucson|hyundai tucson lease deals near you|36",
@@ -3108,7 +3108,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-16T13:03:10.699Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "penn toyota|new 2026 toyota rav4 4wd 5dr. wagon le|36",
@@ -3251,7 +3251,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "toyota — ofertas greater ny|toyota certified used vehicles|39",
@@ -3294,7 +3294,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T13:01:45.451Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 lease deals near you|36",
@@ -3389,7 +3389,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-09T21:01:41.093Z",
-      "lastSeen": "2026-12-04T21:16:16.037Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — subaru forester|2027 subaru forester deals|36",
@@ -3432,7 +3432,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T17:02:00.076Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2027 & 2026 jeep cherokee: prices, special offers, and lease deals|36",
@@ -3609,7 +3609,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-19T13:05:20.211Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — cr-v|2026 honda cr-v deals|39",
@@ -3738,7 +3738,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T21:01:27.989Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — cr-v|honda cr-v lease deals near you|39",
@@ -3781,7 +3781,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-04T13:01:27.542Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — cr-v|2026 honda cr-v deals|36",
@@ -3867,7 +3867,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-09-29T13:06:15.064Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — gmc terrain|gmc terrain lease deals near you|36",
@@ -3910,7 +3910,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-03T14:30:15.929Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue deals|72",
@@ -3996,7 +3996,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-31T13:01:33.516Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — kia sportage|2026 kia sportage deals|36",
@@ -4087,7 +4087,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — kia sportage|2026 kia sportage deals|72",
@@ -4130,7 +4130,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-26T13:28:55.930Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "bay ridge honda|2027 honda cr-v hybrid awd sport|39",
@@ -4173,7 +4173,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T21:01:27.989Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — jeep cherokee|jeep cherokee lease deals near you|42",
@@ -4393,7 +4393,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-26T13:28:55.930Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "lester glenn ford|2026 ford bronco sport|36",
@@ -4522,7 +4522,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-09T13:06:00.093Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "lester glenn gmc|2027 gmc terrain 2027 gmc terrain|36",
@@ -4565,7 +4565,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue deals|36",
@@ -5238,7 +5238,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": null,
-        "raw": "Estimated Payment: $499 /month \n On a 72-month loan, we estimate that taking the Cash Rebate Deal would save approximately $358 per month compared to the Combo Deal."
+        "raw": "Estimated Payment: $499 /month \n On a 72-month loan, we estimate that taking the Cash Rebate Deal would save approximately $365 per month compared to the Combo Deal."
       },
       "metrics": {
         "term": 72,
@@ -5253,7 +5253,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-31T13:01:33.516Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2026 jeep cherokee deals|72",
@@ -5425,7 +5425,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-22T00:12:05.649Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 financing deals & rebates near you|72",
@@ -5640,7 +5640,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-19T17:01:48.346Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — kia sorento|2026 kia sorento deals|36",
@@ -5812,7 +5812,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-07-22T00:12:05.649Z",
-      "lastSeen": "2026-12-05T20:59:12.886Z"
+      "lastSeen": "2026-12-06T02:03:17.720Z"
     },
     {
       "key": "carsdirect — kia sorento|2027 kia sorento deals|36",
