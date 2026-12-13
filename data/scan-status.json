@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:13:22.223Z",
+  "updatedAt": "2026-12-13T04:57:26.135Z",
   "sources": [
     {
       "name": "Premier Ford of Bay Ridge",
@@ -59,67 +59,67 @@
     {
       "name": "CarsDirect — CR-V",
       "region": "agregador por modelo",
-      "status": "ok (13 ofertas, con navegador)"
+      "status": "ok (13 ofertas)"
     },
     {
       "name": "CarsDirect — Bronco Sport",
       "region": "agregador por modelo",
-      "status": "ok (7 ofertas, con navegador)"
+      "status": "ok (7 ofertas)"
     },
     {
       "name": "CarsDirect — GMC Terrain",
       "region": "agregador por modelo",
-      "status": "ok (8 ofertas, con navegador)"
+      "status": "ok (8 ofertas)"
     },
     {
       "name": "CarsDirect — Toyota RAV4",
       "region": "agregador por modelo",
-      "status": "ok (8 ofertas, con navegador)"
+      "status": "ok (8 ofertas)"
     },
     {
       "name": "CarsDirect — Hyundai Tucson",
       "region": "agregador por modelo",
-      "status": "ok (12 ofertas, con navegador)"
+      "status": "ok (12 ofertas)"
     },
     {
       "name": "CarsDirect — Hyundai Santa Fe",
       "region": "agregador por modelo",
-      "status": "ok (13 ofertas, con navegador)"
+      "status": "ok (13 ofertas)"
     },
     {
       "name": "CarsDirect — Kia Sportage",
       "region": "agregador por modelo",
-      "status": "ok (18 ofertas, con navegador)"
+      "status": "ok (18 ofertas)"
     },
     {
       "name": "CarsDirect — Kia Sorento",
       "region": "agregador por modelo",
-      "status": "ok (18 ofertas, con navegador)"
+      "status": "ok (18 ofertas)"
     },
     {
       "name": "CarsDirect — Subaru Forester",
       "region": "agregador por modelo",
-      "status": "ok (8 ofertas, con navegador)"
+      "status": "ok (8 ofertas)"
     },
     {
       "name": "CarsDirect — Mazda CX-50",
       "region": "agregador por modelo",
-      "status": "ok (11 ofertas, con navegador)"
+      "status": "ok (11 ofertas)"
     },
     {
       "name": "CarsDirect — Nissan Rogue",
       "region": "agregador por modelo",
-      "status": "ok (10 ofertas, con navegador)"
+      "status": "ok (10 ofertas)"
     },
     {
       "name": "CarsDirect — Jeep Cherokee",
       "region": "agregador por modelo",
-      "status": "ok (10 ofertas, con navegador)"
+      "status": "ok (10 ofertas)"
     },
     {
       "name": "CarsDirect — VW Tiguan",
       "region": "agregador por modelo",
-      "status": "ok (10 ofertas, con navegador)"
+      "status": "ok (10 ofertas)"
     },
     {
       "name": "BMW of Brooklyn",
@@ -319,7 +319,7 @@
     {
       "name": "Penn Toyota",
       "region": "Greenvale, LI",
-      "status": "HTTP 403 en https://www.penntoyota.com/new-specials/ · HTTP 403 en https://www.penntoyota.com/current-ads/ · HTTP 403 en https://www.penntoyota.com/new-inventory/index.htm · sin ofertas (navegador) en https://www.penntoyota.com/new-specials/ · sin ofertas (navegador) en https://www.penntoyota.com/current-ads/ · sin ofertas (navegador) en https://www.penntoyota.com/new-inventory/index.htm"
+      "status": "ok (2 ofertas, con navegador)"
     },
     {
       "name": "Star Subaru",
@@ -344,7 +344,7 @@
     {
       "name": "Westbury Jeep CDJR",
       "region": "Westbury, LI",
-      "status": "HTTP 403 en https://www.westburyjeep.com/jeep-lease-deals.htm · HTTP 403 en https://westburydeals.com/jeep-deals/ · HTTP 403 en https://www.westburyjeep.com/jeepdeals.htm · sin ofertas (navegador) en https://www.westburyjeep.com/jeep-lease-deals.htm · sin ofertas (navegador) en https://westburydeals.com/jeep-deals/ · sin ofertas (navegador) en https://www.westburyjeep.com/jeepdeals.htm"
+      "status": "HTTP 403 en https://www.westburyjeep.com/jeep-lease-deals.htm · sin ofertas en https://westburydeals.com/jeep-deals/ · HTTP 403 en https://www.westburyjeep.com/jeepdeals.htm · sin ofertas (navegador) en https://www.westburyjeep.com/jeep-lease-deals.htm · sin ofertas (navegador) en https://westburydeals.com/jeep-deals/ · sin ofertas (navegador) en https://www.westburyjeep.com/jeepdeals.htm"
     },
     {
       "name": "Garden City Jeep CDJR",
@@ -354,7 +354,7 @@
     {
       "name": "Yonkers Kia",
       "region": "Yonkers, NY",
-      "status": "ok (3 ofertas, con navegador)"
+      "status": "HTTP 403 en https://www.yonkerskia.com/new-vehicles/new-vehicle-specials/ · HTTP 403 en https://www.yonkerskia.com/new-vehicles/ · sin ofertas (navegador) en https://www.yonkerskia.com/new-vehicles/new-vehicle-specials/ · sin ofertas (navegador) en https://www.yonkerskia.com/new-vehicles/"
     },
     {
       "name": "Autoworld Kia",
@@ -414,7 +414,7 @@
     {
       "name": "Mazda — ofertas oficiales",
       "region": "fabricante — oficial",
-      "status": "timeout en https://www.mazdausa.com/shopping-tools/special-offers · HTTP 404 en https://www.mazdausa.com/vehicles/cx-50/offers · sin ofertas (navegador) en https://www.mazdausa.com/shopping-tools/special-offers · sin ofertas (navegador) en https://www.mazdausa.com/vehicles/cx-50/offers"
+      "status": "HTTP 404 en https://www.mazdausa.com/shopping-tools/special-offers · HTTP 404 en https://www.mazdausa.com/vehicles/cx-50/offers · sin ofertas (navegador) en https://www.mazdausa.com/shopping-tools/special-offers · sin ofertas (navegador) en https://www.mazdausa.com/vehicles/cx-50/offers"
     },
     {
       "name": "Honda — ofertas oficiales",
