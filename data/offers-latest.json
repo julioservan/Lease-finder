@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:58:12.446Z",
+  "updatedAt": "2026-12-19T17:23:55.563Z",
   "offers": [
     {
       "key": "garden state honda|lease a new 2026 honda cr-v lx awd suv auto (model #: rs4h2tew) for on|39",
@@ -1581,7 +1581,7 @@
         "monthly": 199,
         "term": 36,
         "dueAtSigning": null,
-        "msrp": 29590,
+        "msrp": null,
         "price": null,
         "milesPerYear": 10000,
         "residualPct": null,
@@ -1596,7 +1596,7 @@
         "securityDeposit": null,
         "conditions": [],
         "vin": "1HGCY1F22TA041153",
-        "raw": "New Honda Lease & Finance Specials\n Lease \n Accord \n Civic \n CR-V \n Pilot \n \n Disclaimer New 2026 Honda Accord LX $199 per month plus tax on a 36 month lease. $4,995 total due at signing. Amount due at signing includes $4,995 cash or trade-in equity due from customer. Plus government fees and taxes. Includes a $0 security deposit. Net capitalized cost = $22,516. Capitalized cost reduction = $28,875. On approved credit, not all customers will qualify. On approved credit. 10,000 miles per year, $0.20 per excess mile. End of lease disposition fee of $595. Total lease cost: $7164. MSRP: $29,590. Vehicle(s) eligible: 1HGCY1F22TA041153. Image for illustrative purposes only. Expires on Jan 4, 2027."
+        "raw": "New Honda Lease & Finance Specials\n Lease \n Accord \n Civic \n CR-V \n Pilot \n \n Disclaimer New 2026 Honda Accord LX $199 per month plus tax on a 36 month lease. $4,995 total due at signing. Amount due at signing includes $4,995 cash or trade-in equity due from customer. Plus government fees and taxes. Includes a $0 security deposit. Net capitalized cost = $22,516. Capitalized cost reduction = $28,875. On approved credit, not all customers will qualify. On approved credit. 10,000 miles per year, $0.20 per excess mile. End of lease disposition fee of $595. Total lease cost: $7164. TSRP: $29,590. Vehicle(s) eligible: 1HGCY1F22TA041153. Image for illustrative purposes only. Expires on Jan 4, 2027."
       },
       "metrics": {
         "term": 36,
@@ -1604,14 +1604,14 @@
         "driveOff": 0,
         "totalCost": 7164,
         "effectiveMonthly": 199,
-        "pctOfMsrp": 0.672524501520784,
-        "score": 12.391122278056951,
+        "pctOfMsrp": null,
+        "score": null,
         "oneTimeCosts": 199,
-        "dealScore": 96
+        "dealScore": null
       },
       "isTarget": true,
       "firstSeen": "2026-12-08T23:50:13.768Z",
-      "lastSeen": "2026-12-15T10:23:00.091Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "metro honda|honda 399 / 399|36",
@@ -2390,7 +2390,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-10T13:04:05.228Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "hyundai city bay ridge|available hyundai offers:|36",
@@ -2706,7 +2706,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-08T02:40:31.080Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "lester glenn gmc|shop gmc terrain inventory comprar inventario del gmc terrain|36",
@@ -2749,7 +2749,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "open road mazda east brunswick|2026 mazda cx-50 s select awd|36",
@@ -3022,7 +3022,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-10T03:47:45.884Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "penn toyota|penn toyota|36",
@@ -3065,7 +3065,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-09T21:01:41.093Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue deals|36",
@@ -3371,7 +3371,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "toyota — ofertas greater ny|toyota certified used vehicles|39",
@@ -3414,7 +3414,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T13:01:45.451Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 lease deals near you|36",
@@ -3509,7 +3509,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-09T21:01:41.093Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — subaru forester|2027 subaru forester deals|36",
@@ -3600,7 +3600,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-19T13:05:20.211Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — bronco sport|2026 ford bronco sport deals|36",
@@ -3686,7 +3686,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T21:01:27.989Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — cr-v|honda cr-v lease deals near you|39",
@@ -3906,7 +3906,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-08T23:50:13.768Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — cr-v|honda cr-v lease deals near you|36",
@@ -4040,7 +4040,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — kia sportage|2026 kia sportage deals|72",
@@ -4126,7 +4126,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T21:01:27.989Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — vw tiguan|2026 volkswagen tiguan deals|36",
@@ -4341,7 +4341,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2026-12-08T23:50:13.768Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — kia sportage|2027 kia sportage deals|36",
@@ -4470,7 +4470,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2026-12-18T23:58:12.446Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue finance deals|72",
@@ -5029,7 +5029,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-04T10:28:20.733Z",
-      "lastSeen": "2026-12-08T23:50:13.768Z"
+      "lastSeen": "2026-12-19T17:23:55.563Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2027 jeep cherokee deals|36",
@@ -5073,49 +5073,6 @@
       "isTarget": true,
       "firstSeen": "2026-07-22T00:12:05.649Z",
       "lastSeen": "2026-12-18T23:58:12.446Z"
-    },
-    {
-      "key": "carsdirect — toyota rav4|toyota rav4 financing deals & rebates near you|72",
-      "source": "CarsDirect — Toyota RAV4",
-      "region": "agregador por modelo",
-      "url": "https://www.carsdirect.com/toyota/rav4/prices-deals",
-      "name": "Toyota RAV4 Financing Deals & Rebates Near You",
-      "parsed": {
-        "name": "Toyota RAV4 Financing Deals & Rebates Near You",
-        "monthly": 514,
-        "term": 72,
-        "dueAtSigning": null,
-        "msrp": 33495,
-        "price": null,
-        "milesPerYear": null,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": null,
-        "raw": "Toyota RAV4 Financing Deals & Rebates Near You\n Finance your 2026 RAV4 LE 4dr Front-Wheel Drive as low as $514 per month.\n\n Term: 72 months \n MSRP: $33,495 \n\n Get Quote Estimate Your Payment ›"
-      },
-      "metrics": {
-        "term": 72,
-        "monthlyPayment": 514,
-        "driveOff": 0,
-        "totalCost": 37008,
-        "effectiveMonthly": 514,
-        "pctOfMsrp": 1.5345573966263621,
-        "score": 5.43044747081712,
-        "oneTimeCosts": 514,
-        "dealScore": 49
-      },
-      "isTarget": true,
-      "firstSeen": "2026-10-03T18:09:34.137Z",
-      "lastSeen": "2026-11-04T17:01:56.264Z"
     },
     {
       "key": "carsdirect — toyota rav4|2026 toyota rav4 finance deals|72",
