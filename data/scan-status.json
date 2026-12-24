@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:58:42.578Z",
+  "updatedAt": "2026-12-24T19:18:07.692Z",
   "sources": [
     {
       "name": "Premier Ford of Bay Ridge",
@@ -114,7 +114,7 @@
     {
       "name": "CarsDirect — Jeep Cherokee",
       "region": "agregador por modelo",
-      "status": "ok (6 ofertas)"
+      "status": "ok (7 ofertas)"
     },
     {
       "name": "CarsDirect — VW Tiguan",
@@ -159,7 +159,7 @@
     {
       "name": "Paragon Honda",
       "region": "Queens, NY",
-      "status": "ok (14 ofertas)"
+      "status": "ok (16 ofertas)"
     },
     {
       "name": "BMW of Manhattan",
@@ -289,7 +289,7 @@
     {
       "name": "Hyundai City Bay Ridge",
       "region": "Brooklyn, NY",
-      "status": "ok (8 ofertas)"
+      "status": "ok (5 ofertas)"
     },
     {
       "name": "Star Hyundai",
