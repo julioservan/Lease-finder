@@ -1,83 +1,5 @@
 [
  {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Subaru Forester",
-  "best": 265,
-  "count": 1
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Jeep Cherokee",
-  "best": null,
-  "count": 0
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Kia Sportage",
-  "best": 373,
-  "count": 3
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Kia Sorento",
-  "best": 289,
-  "count": 3
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Toyota RAV4",
-  "best": 383.86,
-  "count": 1
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Hyundai Tucson",
-  "best": 289,
-  "count": 2
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Hyundai Santa Fe",
-  "best": 399,
-  "count": 2
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "GMC Terrain",
-  "best": 530.89,
-  "count": 3
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Nissan Rogue",
-  "best": null,
-  "count": 0
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Honda CR-V",
-  "best": 169,
-  "count": 45
- },
- {
-  "t": "2026-10-24T13:02:19.521Z",
-  "model": "Volkswagen Tiguan",
-  "best": null,
-  "count": 0
- },
- {
-  "t": "2026-10-24T17:01:57.103Z",
-  "model": "Ford Bronco Sport",
-  "best": 463.83,
-  "count": 1
- },
- {
-  "t": "2026-10-24T17:01:57.103Z",
-  "model": "Mazda CX-50",
-  "best": 299.76,
-  "count": 3
- },
- {
   "t": "2026-10-24T17:01:57.103Z",
   "model": "Subaru Forester",
   "best": 265,
@@ -11995,6 +11917,84 @@
  },
  {
   "t": "2026-12-28T00:22:21.098Z",
+  "model": "Volkswagen Tiguan",
+  "best": null,
+  "count": 0
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Ford Bronco Sport",
+  "best": 454.81,
+  "count": 2
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Mazda CX-50",
+  "best": 314.28,
+  "count": 4
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Subaru Forester",
+  "best": null,
+  "count": 0
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Jeep Cherokee",
+  "best": null,
+  "count": 0
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Kia Sportage",
+  "best": 388.63,
+  "count": 1
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Kia Sorento",
+  "best": 426.96,
+  "count": 1
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Toyota RAV4",
+  "best": 369,
+  "count": 3
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Hyundai Tucson",
+  "best": 299,
+  "count": 2
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Hyundai Santa Fe",
+  "best": 399,
+  "count": 1
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "GMC Terrain",
+  "best": 329,
+  "count": 2
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Nissan Rogue",
+  "best": null,
+  "count": 0
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
+  "model": "Honda CR-V",
+  "best": 169,
+  "count": 48
+ },
+ {
+  "t": "2026-12-28T23:04:41.347Z",
   "model": "Volkswagen Tiguan",
   "best": null,
   "count": 0
