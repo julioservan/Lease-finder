@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:36:43.484Z",
+  "updatedAt": "2027-01-02T01:45:20.848Z",
   "offers": [
     {
       "key": "garden state honda|lease a new 2026 honda cr-v lx awd suv auto (model #: rs4h2tew) for on|39",
@@ -537,49 +537,6 @@
       "isTarget": true,
       "firstSeen": "2026-11-16T17:01:27.759Z",
       "lastSeen": "2026-11-23T17:01:39.095Z"
-    },
-    {
-      "key": "metro honda|honda 285 / 285|36",
-      "source": "Metro Honda",
-      "region": "Jersey City, NJ",
-      "url": "https://www.metrohonda.com/lease-specials/",
-      "name": "Honda 285 / 285",
-      "parsed": {
-        "name": "Honda 285 / 285",
-        "monthly": 199,
-        "term": 36,
-        "dueAtSigning": null,
-        "msrp": 29590,
-        "price": null,
-        "milesPerYear": 10000,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": null,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": null,
-        "conditions": [],
-        "vin": "1HGCY1F22TA041153",
-        "raw": "New Honda Lease & Finance Specials\n Lease \n Accord \n Civic \n CR-V \n Pilot \n \n Disclaimer New 2026 Honda Accord LX $199 per month plus tax on a 36 month lease. $4995 total due at signing. Amount due at signing includes $4,995 cash or trade-in equity due from customer. Plus government fees and taxes. Includes a $0 security deposit. Net capitalized cost = $22,516. Capitalized cost reduction = $28,875. On approved credit, not all customers will qualify. On approved credit. 10,000 miles per year, $0.20 per excess mile. End of lease disposition fee of $595. Total lease cost: $7,164. MSRP: $29,590. Vehicle(s) eligible: 1HGCY1F22TA041153. Expires on JAN 4, 2027."
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 199,
-        "driveOff": 0,
-        "totalCost": 7164,
-        "effectiveMonthly": 199,
-        "pctOfMsrp": 0.672524501520784,
-        "score": 12.391122278056951,
-        "oneTimeCosts": 199,
-        "dealScore": 96
-      },
-      "isTarget": true,
-      "firstSeen": "2026-11-17T17:01:31.231Z",
-      "lastSeen": "2026-11-17T21:01:39.200Z"
     },
     {
       "key": "metro honda|honda 284 / 284|36",
@@ -1829,6 +1786,49 @@
       "lastSeen": "2027-01-01T20:36:43.484Z"
     },
     {
+      "key": "metro honda|honda 346 / 346|36",
+      "source": "Metro Honda",
+      "region": "Jersey City, NJ",
+      "url": "https://www.metrohonda.com/lease-specials/",
+      "name": "Honda 346 / 346",
+      "parsed": {
+        "name": "Honda 346 / 346",
+        "monthly": 199,
+        "term": 36,
+        "dueAtSigning": null,
+        "msrp": null,
+        "price": null,
+        "milesPerYear": 10000,
+        "residualPct": null,
+        "residualAmount": null,
+        "moneyFactor": null,
+        "apr": null,
+        "downPayment": null,
+        "acqFee": null,
+        "dealerFee": null,
+        "docFee": null,
+        "accessories": null,
+        "securityDeposit": null,
+        "conditions": [],
+        "vin": "1HGCY1F22TA041153",
+        "raw": "New Honda Lease & Finance Specials\n Lease \n Accord \n Civic \n CR-V \n Pilot \n \n Disclaimer New 2026 Honda Accord LX $199 per month plus tax on a 36 month lease. $4,995 total due at signing. Amount due at signing includes $4,995 cash or trade-in equity due from customer. Plus government fees and taxes. Includes a $0 security deposit. Net capitalized cost = $22,516. Capitalized cost reduction = $28,875. On approved credit, not all customers will qualify. On approved credit. 10,000 miles per year, $0.20 per excess mile. End of lease disposition fee of $595. Total lease cost: $7164. TSRP: $29,590. Vehicle(s) eligible: 1HGCY1F22TA041153. Image for illustrative purposes only. Expires on Jan 4, 2027."
+      },
+      "metrics": {
+        "term": 36,
+        "monthlyPayment": 199,
+        "driveOff": 0,
+        "totalCost": 7164,
+        "effectiveMonthly": 199,
+        "pctOfMsrp": null,
+        "score": null,
+        "oneTimeCosts": 199,
+        "dealScore": null
+      },
+      "isTarget": true,
+      "firstSeen": "2027-01-02T01:45:20.848Z",
+      "lastSeen": "2027-01-02T01:45:20.848Z"
+    },
+    {
       "key": "carsdirect — kia sportage|2027 & 2026 kia sportage: prices, special offers, and lease deals|36",
       "source": "CarsDirect — Kia Sportage",
       "region": "agregador por modelo",
@@ -2309,7 +2309,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-18T13:01:35.025Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — hyundai tucson|2026 hyundai tucson: prices, special offers, and lease deals|36",
@@ -2577,7 +2577,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-08T02:40:31.080Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "lester glenn gmc|shop gmc terrain inventory comprar inventario del gmc terrain|36",
@@ -2620,7 +2620,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "open road mazda east brunswick|2026 mazda cx-50 s select awd|36",
@@ -2712,54 +2712,6 @@
       "isTarget": true,
       "firstSeen": "2026-10-06T17:02:00.076Z",
       "lastSeen": "2026-12-31T20:17:42.417Z"
-    },
-    {
-      "key": "open road mazda morristown|2026 mazda cx-50 awd s select|36",
-      "source": "Open Road Mazda Morristown",
-      "region": "Morristown, NJ",
-      "url": "https://www.openroadmazdaofmorristown.com/newspecials.html",
-      "name": "2026 Mazda CX-50 AWD S Select",
-      "parsed": {
-        "name": "2026 Mazda CX-50 AWD S Select",
-        "monthly": 239,
-        "term": 36,
-        "dueAtSigning": 3999,
-        "msrp": 32315,
-        "price": null,
-        "milesPerYear": 7500,
-        "residualPct": null,
-        "residualAmount": null,
-        "moneyFactor": null,
-        "apr": null,
-        "downPayment": 3760,
-        "acqFee": null,
-        "dealerFee": null,
-        "docFee": null,
-        "accessories": null,
-        "securityDeposit": 0,
-        "conditions": [
-          {
-            "key": "toptier",
-            "label": "Top-tier credit"
-          }
-        ],
-        "vin": null,
-        "raw": "Lease offer available on select new 2026 Mazda CX-50 S Select AWD models in dealer stock. Stock #19821. MSRP $32,315. Lease for $239 per month for 36 months with 7,500 miles per year and $0.10 per mile thereafter. $3,999 due at signing/delivery. Amount due at signing includes first month’s payment of $239 and total capitalized cost reduction of $3,760. Gross capitalized cost is $31,113.69 and includes selling price of $28,950.49, $999 dealer documentation fee, $750 acquisition fee, $399 dealer fee, and $15.20 cap fee. Net capitalized cost is $27,353.69. Residual value is $19,389. Security deposit waived. Available to well-qualified lessees subject to credit approval. Not all applicants will qualify. Dealer sets actual prices. See dealer for complete details."
-      },
-      "metrics": {
-        "term": 36,
-        "monthlyPayment": 239,
-        "driveOff": 3999,
-        "totalCost": 12364,
-        "effectiveMonthly": 343.44444444444446,
-        "pctOfMsrp": 1.0628019323671498,
-        "score": 7.84090909090909,
-        "oneTimeCosts": 3999,
-        "dealScore": 75
-      },
-      "isTarget": true,
-      "firstSeen": "2026-07-22T04:16:20.253Z",
-      "lastSeen": "2026-11-17T21:01:39.200Z"
     },
     {
       "key": "carsdirect — toyota rav4|2026 toyota rav4 deals|36",
@@ -2893,7 +2845,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-10T03:47:45.884Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "penn toyota|penn toyota|36",
@@ -3242,7 +3194,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-22T19:42:48.709Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "autoworld kia|2026 kia sportage lx|24",
@@ -3290,7 +3242,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "toyota — ofertas greater ny|toyota certified used vehicles|39",
@@ -3333,7 +3285,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-03T13:01:45.451Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — toyota rav4|toyota rav4 lease deals near you|36",
@@ -3562,7 +3514,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-19T13:05:20.211Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — bronco sport|2026 ford bronco sport deals|36",
@@ -3959,7 +3911,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — kia sportage|2026 kia sportage deals|72",
@@ -4217,7 +4169,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-11-05T13:02:12.246Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — kia sportage|2027 kia sportage deals|36",
@@ -4346,7 +4298,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-10-06T13:04:14.090Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — nissan rogue|2026 nissan rogue finance deals|72",
@@ -4905,7 +4857,7 @@
       },
       "isTarget": true,
       "firstSeen": "2026-12-04T10:28:20.733Z",
-      "lastSeen": "2027-01-01T20:36:43.484Z"
+      "lastSeen": "2027-01-02T01:45:20.848Z"
     },
     {
       "key": "carsdirect — jeep cherokee|2026 jeep cherokee deals|84",
